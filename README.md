@@ -8,7 +8,7 @@ A student sends a ticket and sees its route:
 
 Staff see the tickets that need a person:
 
-![Staff queue with one waiting ticket and two routed tickets](docs/staff-queue.jpg)
+![Staff queue with one ticket waiting for a person](docs/staff-queue.jpg)
 
 ## Run it
 
